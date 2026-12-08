@@ -6,9 +6,14 @@ Focused on **web application security**, **iOS & mobile AppSec**, **REST/GraphQL
 
 ---
 
-#### Featured Security Engineering Project
+#### Featured Security Engineering Projects
 
+- **[`burp-sentinel`](https://github.com/moagi-sec/burp-sentinel)** — Zero-dependency passive Burp Suite XML & HAR security triage CLI, OWASP WSTG reporter, IDOR/BOLA authorization-matrix generator, capture-to-capture surface diff engine, SARIF 2.1.0 exporter, and Burp Suite Professional BChecks & Bambda filter pack.
 - **[`ipa-sentinel`](https://github.com/moagi-sec/ipa-sentinel)** — Zero-dependency Python static iOS IPA/Mach-O security auditor, concurrent multi-worker triage autopilot, release-to-release attack-surface diff engine, headless Ghidra bridge, SARIF 2.1.0 reporter, and local web workbench.
+
+#### Shipped Software & Extensions
+
+- **[`maps-leads-extractor`](https://github.com/moagi-sec/maps-leads-extractor)** — Manifest V3 Chrome extension (*MapsLeads*) for local business prospecting, website email/social discovery, and formula-safe RFC 4180 CSV/JSON export.
 
 ---
 
